@@ -1,0 +1,53 @@
+
+# ==========================================
+# NetPilot AI - Project Dependencies
+# ==========================================
+
+# 1. LLM Integration
+ollama
+langchain
+langchain-core
+langchain-ollama
+
+# 2. Agentic AI Framework
+langgraph
+langgraph-checkpoint
+
+# 3. Structured Output and Validation
+pydantic
+pydantic-settings
+
+# 4. GUI Automation
+pyautogui
+pygetwindow
+pynput
+pyperclip
+
+# 5. Computer Vision and Image Processing
+opencv-python
+Pillow
+numpy
+
+# 6. System and Process Management
+psutil
+pywin32
+
+# 7. API and HTTP Communication
+requests
+httpx
+
+# 8. Environment and Configuration
+python-dotenv
+
+# 9. Data Handling
+pandas
+
+# 10. Backend (Future Application)
+fastapi
+uvicorn[standard]
+python-multipart
+
+# 11. Development and Testing
+pytest
+ipykernel
+jupyter
